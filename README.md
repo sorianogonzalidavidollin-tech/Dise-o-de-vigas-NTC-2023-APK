@@ -6,18 +6,32 @@
   Normas Técnicas Complementarias para Diseño y Construcción de Estructuras de Concreto 2023 (CDMX).</b>
 </p>
 
-<p align="center">
-  <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
-  <img alt="Norma" src="https://img.shields.io/badge/Norma-NTC--Concreto%202023-1F4E79">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-1.0-blue">
-  <img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-pr%C3%B3ximamente-lightgrey?logo=googleplay">
-</p>
+
+
 
 <p align="center">
-  <img src="capturas/1_app.png" width="200" alt="Pestaña Sección">
-  <img src="capturas/2_armado.png" width="200" alt="Pestaña Armado">
-  <img src="capturas/3_cargas.png" width="200" alt="Pestaña Cargas">
+  <img width="411" height="891" alt="image" src="https://github.com/user-attachments/assets/1c84aa90-aff9-4e5e-a16f-a919b9b2fdc9" />
+
 </p>
+
+
+<p align="center">
+  <img width="411" height="1222" alt="image" src="https://github.com/user-attachments/assets/bf2bd50e-1e10-42ce-a548-3950ab45b36b" />
+
+</p>
+
+
+<p align="center">
+  <img width="411" height="672" alt="image" src="https://github.com/user-attachments/assets/8ef087f8-cb4c-4de7-9548-1be687dd38b9" />
+
+
+</p>
+
+
+
+
+
+
 
 ---
 
@@ -47,7 +61,8 @@ Capturas la sección, el armado y las demandas, y la app te dice al instante si 
 - 🔒 **Sin anuncios, sin registro y sin recopilar datos.** Funciona sin internet.
 
 <p align="center">
-  <img src="capturas/4_resultados.png" width="260" alt="Pestaña Resultados">
+  <img width="411" height="2247" alt="image" src="https://github.com/user-attachments/assets/5acac423-6b7c-4b02-8186-d9355948d32f" />
+
 </p>
 
 ## Precisión
